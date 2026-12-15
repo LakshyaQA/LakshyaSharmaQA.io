@@ -34,7 +34,8 @@ const Contact = () => {
     e.preventDefault()
     setIsSubmitting(true)
 
-    const ACCESS_KEY = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY
+    const ACCESS_KEY =
+      import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || import.meta.env.WEB3FORMS_ACCESS_KEY
 
     if (!ACCESS_KEY) {
       console.error('Web3Forms access key is missing.')
