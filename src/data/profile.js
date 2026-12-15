@@ -16,10 +16,10 @@ export const profileData = {
 
   // Hero Section
   hero: {
-    headline: 'QA Automation Engineer',
-    subheadline: 'Playwright · Appium · Python/TypeScript · Azure DevOps · Selenium · BrowserStack',
+    headline: 'QA Automation Engineer | SDET',
+    subheadline: 'Playwright · TypeScript · Appium · WebdriverIO · Selenium · PyTest · Postman',
     description:
-      'QA Automation Engineer with 2.8+ years of expertise in architecting scalable automation frameworks, API & mobile testing, and high-performance Web testing using Playwright and Selenium.',
+      'QA Automation Engineer with hands-on experience designing and optimizing end-to-end testing frameworks across Web, Mobile, and API systems.',
     typingText: [
       'Web Automation',
       'Mobile Automation',
@@ -33,7 +33,7 @@ export const profileData = {
   // About Section
   about: {
     summary:
-      "I'm a QA Automation Engineer based in Jaipur with 2.8+ years of experience in the software testing lifecycle (STLC). I specialize in building TDD-based automation frameworks using Playwright and Appium, integrating robust CI/CD pipelines, and leveraging Agentic AI for optimized test planning and maintenance. I have a proven track record of accelerating regression execution by 40% and ensuring 95%+ release stability across Web, Mobile, and API applications.",
+      'QA Automation Engineer with hands-on experience designing and optimizing end-to-end testing frameworks across Web, Mobile, and API systems. Proficient in Playwright, TypeScript, Appium, WebdriverIO, Selenium, PyTest, and Postman. Skilled in building modular Page Object Models, refactoring legacy test execution setups using JSON configurations, and embedding automated test suites into build pipelines to ensure release stability.',
     personalIntro:
       'Passionate about building robust QA processes, I leverage automation, performance testing, and prompt engineering to reduce bugs early, enhance efficiency, and deliver reliable, high-performance software.',
   },
@@ -107,34 +107,32 @@ export const profileData = {
   // Experience
   experience: [
     {
-      company: 'TuningBill Services Pvt Ltd.',
+      company: 'QGINDIA SOFTWARE PRIVATE LIMITED',
       role: 'QA Automation Engineer',
-      duration: 'Oct 2025 - Present',
+      duration: 'October 2025 – Present',
       location: 'Jaipur, India',
       logo: '/api/placeholder/60/60',
       achievements: [
-        'Architected and refactored a scalable Mobile Automation Framework from scratch using POM and TDD patterns',
-        'Implemented Android and iOS test execution using Appium with BrowserStack for parallel execution',
-        'Integrated 3+ test suites into CI/CD pipelines using Azure DevOps and Jenkins, reducing manual execution by 50%',
-        'Developed Playwright-based web automation in TypeScript covering critical user journeys across all major browsers',
-        'Leveraged Agentic AI and prompt engineering to automate manual test case creation and framework maintenance',
-        'Analyzed flaky test failures and optimized waits/retries, improving pipeline stability and reliability',
+        'Architected and built a scalable web UI framework from scratch using Playwright and TypeScript, covering 20+ critical business workflows with Page Object Models (POM).',
+        'Refactored an existing mobile test framework using Appium, WebdriverIO, and Mocha, migrating 15+ core test suites across 2 mobile OS platforms (Android & iOS) via JSON configuration files.',
+        'Configured 5+ web and mobile regression suites within CI/CD workflows, automating triggers on daily code commits to accelerate build validation.',
+        'Validated 30+ REST API endpoints using Postman, verifying status codes, JSON payload schemas, and headers across 2-week sprint cycles.',
+        'Managed complete defect life cycles in JIRA, tracking 40+ functional defects through resolution in collaboration with development teams.',
       ],
-      projects: ['smiONE: Fintech Payment System'],
+      projects: ['Fintech Payment System'],
     },
     {
-      company: 'IIHT-Techademy',
+      company: 'IIHT-Techademy Learning Solutions Pvt. Ltd.',
       role: 'QA Automation Engineer',
-      duration: 'Aug 2023 - Oct 2025',
+      duration: 'August 2023 – September 2025',
       location: 'Pune, India',
       logo: '/api/placeholder/60/60',
       achievements: [
-        'Boosted regression efficiency by 40% through hybrid test automation framework (Selenium, Pytest, TestNG)',
-        'Reduced crash rates by 30% via rigorous testing and shift-left bug detection',
-        'Integrated automation suites into Jenkins CI/CD pipelines, cutting manual execution effort',
-        'Executed performance testing with JMeter, improving response times by 20%',
-        'Led quality assurance for AI-driven projects including AEYE Proctoring System',
-        'Managed end-to-end testing for Yaksha Assessment Platform and Campus Portal',
+        'Maintained a hybrid test automation framework using Selenium, Python, and PyTest, scaling execution across 50+ test scripts for an AI-based proctoring web application.',
+        'Conducted backend validation by analyzing asynchronous Kafka event streams, persistent WebSocket connections, and executing 20+ complex SQL queries across relational database tables.',
+        'Supported performance load testing using JMeter, assisting senior engineers in executing scenarios with 100+ virtual user loads to evaluate system response bottlenecks.',
+        'Executed 10+ API test collections via Postman to perform continuous smoke and sanity checks across 3 release environments.',
+        'Coordinated sprint testing, defect tracking, and UAT execution using JIRA and Zephyr across 10+ major application software releases.',
       ],
       projects: [
         'AEYE - AI Proctoring System',
@@ -206,7 +204,7 @@ export const profileData = {
   // Professional Projects (Experience Summary)
   professionalProjects: [
     {
-      name: 'smiONE: Fintech Payment System',
+      name: 'Fintech Payment System',
       description:
         'Fintech payment ecosystem requiring high security and cross-platform reliability.',
       role: 'Lead Mobile & Web Automation Engineer focusing on Appium and Playwright orchestration',
@@ -258,22 +256,22 @@ export const profileData = {
   resume: {
     downloadUrl: '/LakshyaSharmaQAAutomationEngineerResume.pdf',
     highlights: [
-      '2.8+ Years Experience',
-      'Appium & Playwright Expert',
-      'Web testing using Playwright and Selenium',
-      '95%+ Release Stability',
-      '50% Regression Efficiency Gains',
-      'CI/CD Orchestration (Azure DevOps)',
+      'Playwright & TypeScript E2E',
+      'Appium & WebdriverIO Mobile',
+      'Selenium & PyTest Hybrid',
+      '30+ REST APIs & Kafka/WS',
+      '5+ CI/CD Regression Suites',
+      'ISTQB CTFL Certified',
     ],
   },
 
   // SEO Data
   seo: {
-    title: 'Lakshya Sharma | QA Automation Engineer Portfolio',
+    title: 'Lakshya Sharma | QA Automation Engineer & SDET Portfolio',
     description:
-      'QA Automation Engineer with 2.8+ years experience in Playwright, Appium, Selenium, and Azure DevOps. Specializing in Web, Mobile, and API testing with a focus on Jaipur/Pune locations.',
+      'QA Automation Engineer & SDET with hands-on experience in Playwright, TypeScript, Appium, WebdriverIO, Selenium, PyTest, and Postman across Web, Mobile, and API systems.',
     keywords:
-      'QA Automation Engineer, Playwright, Appium, Selenium, Azure DevOps, BrowserStack, Web testing, Agentic AI, Jaipur QA, Lakshya Sharma',
+      'QA Automation Engineer, SDET, Playwright, TypeScript, Appium, WebdriverIO, Selenium, PyTest, Postman, CI/CD, Jaipur QA, Lakshya Sharma',
     ogImage: '/og-image.jpg',
   },
 }

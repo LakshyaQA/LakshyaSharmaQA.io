@@ -196,9 +196,9 @@ const Resume = () => {
                     </h3>
                     <div className="text-sm text-gray-600 dark:text-gray-400">
                       <p className="font-medium">
-                        Bachelor's Degree in Computer Science/Engineering
+                        B.Tech – Bikaner Technical University
                       </p>
-                      <p>Relevant Coursework: Software Testing, Database Management</p>
+                      <p>March 2019 – September 2022 • GPA: 8.5/10</p>
                     </div>
                   </div>
 
