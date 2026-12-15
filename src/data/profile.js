@@ -119,7 +119,7 @@ export const profileData = {
         'Validated 30+ REST API endpoints using Postman, verifying status codes, JSON payload schemas, and headers across 2-week sprint cycles.',
         'Managed complete defect life cycles in JIRA, tracking 40+ functional defects through resolution in collaboration with development teams.',
       ],
-      projects: ['smiONE: Fintech Payment System'],
+      projects: ['Fintech Payment System'],
     },
     {
       company: 'IIHT-Techademy Learning Solutions Pvt. Ltd.',
@@ -204,7 +204,7 @@ export const profileData = {
   // Professional Projects (Experience Summary)
   professionalProjects: [
     {
-      name: 'smiONE: Fintech Payment System',
+      name: 'Fintech Payment System',
       description:
         'Fintech payment ecosystem requiring high security and cross-platform reliability.',
       role: 'Lead Mobile & Web Automation Engineer focusing on Appium and Playwright orchestration',
