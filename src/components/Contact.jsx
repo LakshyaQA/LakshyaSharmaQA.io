@@ -34,12 +34,10 @@ const Contact = () => {
     e.preventDefault()
     setIsSubmitting(true)
 
-    const SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID
-    const TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID
-    const PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY
+    const ACCESS_KEY = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY
 
-    if (!SERVICE_ID || !TEMPLATE_ID || !PUBLIC_KEY) {
-      console.error('EmailJS configuration is missing.')
+    if (!ACCESS_KEY) {
+      console.error('Web3Forms access key is missing.')
       addToast(
         "Oh no! Looks like I haven't tested my own website configuration... Lakshya is fixing it! 🔧",
         'error'
@@ -49,17 +47,25 @@ const Contact = () => {
     }
 
     try {
-      await emailjs.send(
-        SERVICE_ID,
-        TEMPLATE_ID,
-        {
-          from_name: formData.name,
-          from_email: formData.email,
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          access_key: ACCESS_KEY,
+          name: formData.name,
+          email: formData.email,
           subject: formData.subject,
           message: formData.message,
-        },
-        PUBLIC_KEY
-      )
+        }),
+      })
+
+      const result = await response.json()
+      if (!response.ok || !result.success) {
+        throw new Error(result.message || 'Submission failed')
+      }
 
       addToast(
         "Message sent! My API didn't crash this time. Lakshya will reply soon! 📧",
@@ -67,7 +73,7 @@ const Contact = () => {
       )
       setFormData({ name: '', email: '', subject: '', message: '' })
     } catch (error) {
-      console.error('EmailJS error:', error)
+      console.error('Web3Forms error:', error)
       addToast(
         "Failed to send message. You found a bug—I promise I'm better at testing your software! 😅",
         'error'
